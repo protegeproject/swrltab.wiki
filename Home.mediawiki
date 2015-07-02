@@ -1,6 +1,4 @@
-The SWRLTab is a [https://github.com/protegeproject/swrlapi/wiki SWRLAPI]-based tool that provides a set of standalone graphical interfaces for managing SWRL rules. These interfaces are designed to be embeddable into third party Java applications.
-
-A [http://protege.stanford.edu Protégé Desktop Ontology Editor]-based [https://github.com/protegeproject/swrltab-plugin/wiki SWRLTab Plugin] is also available.
+The SWRLTab is a [https://github.com/protegeproject/swrlapi/wiki SWRLAPI]-based tool that provides a set of standalone graphical interfaces for managing SWRL rules. 
 
 The SWRLTab's main components include:
 
@@ -11,3 +9,7 @@ The SWRLTab's main components include:
 * A [https://github.com/protegeproject/swrlapi/wiki/SQWRLQueryTab SQWRL Query Tab] for executing SQWRL queries.
 
 * An [https://github.com/protegeproject/swrlapi/wiki/OWL2RLTab OWL 2 RL Tab] for interacting with SWRLAPI-based [http://www.w3.org/TR/owl2-profiles/#OWL_2_RL OWL 2 RL] reasoners.
+
+The SWRLTab's graphical components are designed to be embeddable into third party Java applications.
+
+A [http://protege.stanford.edu Protégé Desktop Ontology Editor]-based [https://github.com/protegeproject/swrltab-plugin/wiki SWRLTab Plugin] is also available.
